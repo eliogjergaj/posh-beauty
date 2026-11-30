@@ -1,0 +1,66 @@
+[
+  {
+    "src": "/images/gallery/01-posh-lips-satin.webp",
+    "alt": "Posh Lips result framed in pink satin, with the Posh Beauty watermark",
+    "width": 1170,
+    "height": 1389,
+    "approved": true,
+    "hero": true
+  },
+  {
+    "src": "/images/gallery/02-lips-before-after.webp",
+    "alt": "Lip filler before and after, front view, with the Posh Beauty watermark",
+    "width": 1170,
+    "height": 998,
+    "approved": true
+  },
+  {
+    "src": "/images/gallery/03-posh-lips-glossy.webp",
+    "alt": "Glossy, defined lips straight after a Posh Lips treatment",
+    "width": 945,
+    "height": 1302,
+    "approved": true
+  },
+  {
+    "src": "/images/gallery/04-lips-before-after-side.webp",
+    "alt": "Lip filler before and after: natural lips above, treated lips below",
+    "width": 1170,
+    "height": 1404,
+    "approved": true
+  },
+  {
+    "src": "/images/gallery/05-client-lips-result.webp",
+    "alt": "Client relaxing after lip filler, with the caption: the best compliment, clients booking after seeing the lips I've created on their friends",
+    "width": 465,
+    "height": 805,
+    "approved": true
+  },
+  {
+    "src": "/images/gallery/06-posh-lips-profile.webp",
+    "alt": "Posh Lips result seen from above, soft and glossy",
+    "width": 992,
+    "height": 1481,
+    "approved": true
+  },
+  {
+    "src": "/images/gallery/07-lips-three-angles.webp",
+    "alt": "Lip filler result shown from three angles",
+    "width": 424,
+    "height": 847,
+    "approved": true
+  },
+  {
+    "src": "/images/gallery/08-lips-before-after-inset.webp",
+    "alt": "Lip filler result with a before photo inset in the corner",
+    "width": 1162,
+    "height": 1600,
+    "approved": true
+  },
+  {
+    "src": "/images/gallery/09-posh-lips-side.webp",
+    "alt": "Posh Lips result in side profile",
+    "width": 473,
+    "height": 792,
+    "approved": true
+  }
+]

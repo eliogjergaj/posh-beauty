@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme {
+  /* Palette from the Lovable reference design (oklch values converted to hex). */
+  --color-ivory: #fffafa; /* page background */
+  --color-sand: #f8ebea; /* blush section background */
+  --color-nude: #efdcd6;
+  --color-blush: #d5b6a8; /* sand */
+  --color-champagne: #9e8177; /* mauve, decorative only (3.5:1) */
+  --color-gold: #7a5d54; /* deep mauve for accent text: 5.8:1 */
+  --color-espresso: #513735; /* body text: 10.4:1 */
+  --color-ink: #2e0000; /* maroon: headings and buttons */
+  --color-muted: #6f5852; /* 6.4:1 */
+  --color-line: #f0dfdb;
+
+  --font-display: var(--font-arapey), "Arapey", "Times New Roman", serif;
+  --font-sans: var(--font-dm-sans), "DM Sans", system-ui, sans-serif;
+
+  --animate-rise: rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    background: var(--color-ivory);
+    color: var(--color-espresso);
+    font-family: var(--font-sans);
+    text-rendering: optimizeLegibility;
+  }
+  h1,
+  h2,
+  h3 {
+    color: var(--color-ink);
+  }
+  ::selection {
+    background: var(--color-nude);
+    color: var(--color-ink);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .eyebrow {
+    font-family: var(--font-sans);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--color-gold);
+  }
+  .rule {
+    display: block;
+    width: 3rem;
+    height: 1px;
+    background: var(--color-champagne);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
